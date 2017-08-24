@@ -10,7 +10,7 @@ Após ir para o determinado diretório, utilizando o comando "cd" (change direct
 (i) qual a função do comando history;  
 Exibe o histórico de comandos digitados no terminal, como a lista gerada no teste foi extensa com caracteres não digitados hoje no computador da UFG, provavelmente exibe os comandos executados desde o primeiro  funcionamento da máquina no sistema operacional linux.  
 (ii) qual o utilitário empregado para exibir a documentação de determinado comando?  
-O comando man, que exibe o manual, ou a documentação de todo e qualquer comando.
+O comando man, que exibe o manual, ou a documentação de todo e qualquer comando.  
 (iii) qual a função do utilitário ou comando rsync?  
 De acordo com o manual do rsync, após executar o comando "man rsync", temos que o rsync é um rápido, versátil,
 remota e local, ferramenta de cópias de arquivos. Provém também uma extensa lista de comandos para utilizar a ferramenta no terminal do linux.  

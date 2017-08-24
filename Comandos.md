@@ -13,7 +13,7 @@ Exibe o histórico de comandos digitados no terminal, como a lista gerada no tes
 O comando man, que exibe o manual, ou a documentação de todo e qualquer comando.  
 (iii) qual a função do utilitário ou comando rsync?  
 De acordo com o manual do rsync, após executar o comando "man rsync", temos que o rsync é um rápido, versátil,
-remota e local, ferramenta de cópias de arquivos. Provém também uma extensa lista de comandos para utilizar a ferramenta no terminal do linux.  
+remoto e local, ferramenta de cópias de arquivos. Provém também uma extensa lista de comandos para utilizar a ferramenta no terminal do linux.  
 (iv) qual o comando para acompanhar as mudanças em um arquivo de texto, por exemplo, um arquivo de log?  
 ???????
 

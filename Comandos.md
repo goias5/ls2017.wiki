@@ -2,7 +2,7 @@
 cat -n nomeDoArquivo  
 2 - Apresentar os nomes dos arquivos com a extensão .java, contidos em determinado diretório, em ordem decrescente do número de linhas.  
 Após ir para o determinado diretório, utilizando o comando "cd" (change directory), o usuário deve digitar:  
-???????  (foi tentado diversas variações de 'ls -I "[^*.java]" ' mas nada funcionou. Não sei a resposta)
+???????  (foi tentado diversas variações de 'ls -I "[^*.java]" ' mas nada funcionou. Não sei a resposta)  
 3 - Assumindo que todos os arquivos de teste possuem o sufixo Test.java, contar quantos desses arquivos estão presentes em um dado diretório.  
 ???????  (Não faço idéia da resposta)
 4 - Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres main.  

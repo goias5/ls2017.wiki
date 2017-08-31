@@ -64,3 +64,7 @@ Ao pesquisar no google, encontramos o nuget como opção, porém nunca utilizei 
 JavaScript
 
 Ao fazer a pesquisa, encontramos o NDS, Node Package Manager, para o JavaScript. Link: "https://www.npmjs.com/"
+
+Swift  
+
+Para Swift temos o swift package manager. É uma ferramenta. Nunca utilizei. link: "https://swift.org/package-manager/"

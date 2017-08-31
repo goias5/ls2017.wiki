@@ -1,4 +1,4 @@
-**Principais ambientes de desenvolvimento:  **
+**Principais ambientes de desenvolvimento:**
 
 --Java--  
 1-NetBeans  
@@ -29,7 +29,7 @@ https://developer.apple.com/xcode/ide/
 3- CodeRunner2  
 https://coderunnerapp.com/  
 
-**Ambiente de desenvolvimento Online ** 
+**Ambiente de desenvolvimento Online** 
 
 Nunca utilizei ou precisei utilizar uma IDE online, porém existém algumas, ao se fazer uma rápida pesquisa no google. Uma delas por exemplo seria a "https://ideone.com/". Através destes ambientes, é possível programar sem possuir um ambiente de desenvolvimento na própria máquina. Acredito que seja útil para quando não é possível instalar o ambiente adequado de desenvolvimento na máquina, ou é possível somente através de máquina virtual, casos de sistemas operacionais incompatíveis ou máquinas incompatíveis, como um Apple.  
 

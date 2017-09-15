@@ -3,7 +3,7 @@ b) - 7
 c)  
 Tigera  
  Aplicações modernas requerem uma nova abordagem para conectividade, e Tigera entrega isso. Aplicações modernas são construídas como uma rede distribuída altamente dinâmica. Essa arquitetura nativa de nuvem conduz a um crescimento exponencial na conectividade, apresentando novos desafios para desenvolvedores e times operacionais. Tigera entrega software essencial e de experiência para ajudar você a navegar na nuvem.
- Tigera é um serviço de conectividade para aplicações de nuvens. Diz monitorar, diagnosticar e reparar a conectividade da aplicação, assim como garantir eficiência e segurança. Utiliza Kubernetes.
+ Tigera é um serviço de conectividade para aplicações de nuvens. Diz monitorar, diagnosticar e reparar a conectividade da aplicação, assim como garantir eficiência e segurança. Utiliza Kubernetes. Kubernetes é uma plataforma de código aberto designada para automatizar implantação, escalamento, e operar containers de aplicações. Containers são aplicações que, em seu código já vem como todas as bibliotecas e tudo mais que ela precisa para ser utilizada, desta forma evitando que o sistema operacional tenha que preparar bibliotecas previamente, atualizar certos recursos necessários, etc.
 
 NetFlix Ribbon  
  Netflix Ribbon é uma biblioteca em nuvem de comunicação inter processos. Provê algoritmos de balanceamento do lado do cliente. Além disso, provê integração de descoberta de serviços, tolerância a falhas e regras de configuração de balanceamento de carga. Serve para balancear a carga entre mais de um servidor.  

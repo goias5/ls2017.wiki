@@ -39,8 +39,47 @@ Zabbix
 Digitar Rebar  
  Digitar Rebar é um provedor de centro de dados e controle de andaimes aberto, simples e rápido, designado com a arquitetura nativa de nuvem. Uma abordagem de metal à mostra nativo de nuvem provê uma infraestrutura como código dirigida a interface de programação de aplicações sem prender você em uma plataforma de hardware específica, sistema operacional ou modelo de configuração. A missão do Rebar é adotar a natureza heterogênea das operações de centros de dados enquanto elimina a complexidade dos passos manuais. O princípio motivador do Digital Rebar é colaborar com a tecnologia que revoluciona como operações de infraestrutura de centros de dados tradicionais podem graciosamente absorver cargas de trabalho da próxima geração sem criar uma complexidade tecnológica adicional. A capacidade do Digital Rebar permite atualizações e contínuo desenvolvimento de automação, que é importante para larga escala, desenvolvimentos em escala de produção de evolução de tecnologias complexas como Docker, Kubernetes, Mesos, Cloud Foundry, OpenStack, e Ceph. Digitar Rebar é uma implementação aberta pronta de produção que pode ser desginada para implementação de segurança em larga escala, centros de dados multi-localizados. Isso efetivamente produz melhores práticas numa forma que permite criação de consistentes e descobertos ambientes operacionais. Usuário se beneficiam com um rápido tempo de valor, e a comunidade beneficia tendo consistentes instalações sobre o ecossistema.  
 
-d)
+d) e)
+# APP Definition & Development  
+## Database & Data Analytics  
+## Streaming  
+## SCM  
+## Registry Services  
+## Application Definition  
+## CI/CD  
 
+
+# Orchestration & Management  
+## Scheduling & Orchestration  
+## Coordination & Service Discovery  
+## Service Management  
+
+
+# Runtime  
+## Cloud-Native Storage  
+## Container Runtime  
+## Cloud-Native Network  
+
+# Provisioning  
+## Bare Metal  
+## Infrastructure Automation  
+## Host Management/Tooling  
+## Secure Images  
+
+# Public Cloud  
+
+# Platforms  
+## PaaS/Container Service  
+## Serverless/Event-Based  
+
+# Observability & Analysis  
+## Monitoring  
+## Logging  
+## Tracing  
+
+f) Ao menos para mim, é impossível escolher uma opção, em cada um dos tópicos, sem antes conhecer detalhadamente cada uma das opções disponíveis, e compreender em como ela resolveria meu problema.  
+
+g) Eu acredito importantíssimo esta atividade, inclusive dediquei boa parte do meu tempo nesta atividade que demorou não só uma semana mas várias, pesquisando e lendo, e vendo vídeos, que explicavam detalhadamente alguns dos serviços que foram descritos. Por mim, eu ficaria pesquisando e estudando isto até entender a base de todos os serviços, e ter uma noção bem boa do que cada um faz, pra que servem, e as diferenças entre serviços do mesmo tipo, o que um oferece e que outro não oferece, coisas do tipo. Perdi boa parte do meu tempo nisso e gostaria de perder mais, acredito que o ideal seria ter uma matéria no curso que focasse as 64 horas em estudar, por exemplo, TODAS estas opções de produtos, ao invés das matérias atuais que, algumas, falam coisas repetitivas sobre processos, SCRUM, e coisas banais que ao meu ver todos já estão cansados de saber. Portanto a proposta foi excelente, porém o tempo para estudo pra mim foi insuficiente, eu gastei mais do que podia e atrasei propositalmente as outras atividades, porém não me arrependo desta minha escolha e do estudo que fiz, que acredito foi muito bom e muito interessante.  
 
 
 

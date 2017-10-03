@@ -17,6 +17,19 @@ TomCat - É uma implementação em código aberto do Java Servlet, JavaServer Pa
 
 JBoss EAP
 
-JBoss Enterprise Application Platform (Plataforma de aplicação empresarial) provê uma arquitetura de nuvem pronta, inovadora e modular.
+ JBoss Enterprise Application Platform (Plataforma de aplicação empresarial) provê uma arquitetura de nuvem pronta, inovadora e modular, pronta pra nuvem, e também poderoso gerenciamento e automação, e produtividade de desenvolvedor de primeira classe. Possui recursos como clustering (técnica de aglomeramento automático de dados semelhantes mais próximos segundo seu grau de semelhança, e acordo com o algoritmo de agrupamento utilizado) altamente disponível, cache distribuído, sistema de mensagens, transações, e uma completa pilha de serviços web. Oferece suporte completo e flexibilidade de desenvolvimento para o Java Enterprise Edition em qualquer ambiente. Resumindo, é uma plataforma para você hospedar suas aplicações, e assim outras pessoas poderem acessar suas aplicações, sem que você tenha que ter um computador ligado e pronto para fazer os processamentos de dados destas aplicações.
+
+Groovy
+
+ O Groovy é uma linguagem de programação, dinâmica, opcionalmente digitada, com capacidade de digitação estática e compilação estática, para a plataforma Java, com o objetivo de melhorar a produtividade do desenvolvedor Java graças a uma sintaxe, concisa, familiar e fácil de aprender. Ela se integra tranquilamente com qualquer programa Java, e imediatamente entrega para a sua aplicação recursos poderosos, incluindo capacidade de scripts(roteiros), criação de uma linguagem específica de domínio, meta programação e programação funcional em tempo de execução e em tempo de compilação. Tem uma curva de aprendizado horizontal, concisa, fácil de ler e com sintaxe expressiva, fácil para aprender para desenvolvedores Java. Se integra facilmente com o Java, e tem um ecossistema rico e vibrante, incluindo facilidades para desenvolvimento Web, aplicações reativas, concorrência, assincronicidade, biblioteca de paralelismo, funcionalidades de teste, ferramentas de construção, análise de códigos, construção de guia de interface com o usuário.
+
+Scala
+
+ É uma linguagem de programação, dirigida para Java ou JavaScript, onde métodos ou atributos estáticos não existem, e são no lugar substituídos por objetos utilizando o padrão Singleton. Scala interage facilmente com código java, e todas as classes do pacote java.lang são importadas por padrão, enquanto outras precisam ser importadas explicitamente. Em Scala tudo é um objeto, incluindo números ou funções. É uma linguagem orientada a objetos pura, neste sentido. Porém Scala também suporta o paradigma funcional.
+
+Jetty
+
+ Jetty é um servidor Web e um container javax.servlet(Um programa Java, que basicamente funciona no servidor para gerar conteúdo dinâmico para o o suário acessando o site ou aplicação web ao qual funciona este servlet) , além de suporte para HTTP/2, WebSocket, OSGi, JMX, JNDI, JAAS e muitas outras integrações. Estes componentes são de código aberto e disponíveis para uso comercial e distribuição. É usado para uma variedade grande de projetos e produtos, tanto no desenvolvimento como produção. Pode ser facilmente embutido em dispositivos, ferramentas, códigos conjuntos de funcionalidades genéricas, servidores de aplicações, e computadores ligados trabalhando em conjunto, controlados e programados por um software, chamados de cluster. Ele possui como recursos flexibilidade e extensibilidade, baixo uso de memória, capacidade de ser embutido, assincronismo, capacidade de ser adaptável para empresas,  duplamente licenciado, por Apache e Eclipse, Computadores ligados e trabalhando em conjunto (clusters) grandes, como o da Yahoo, o Yahoo Hadoop Cluster, onde se pode utilizar como servidor para sua aplicação. Possui computação em nuvem, como o da Google, o Google AppEngine, softwares como serviço (SaaS, Software as a Service), como o Yahoo! Zimbra, que é uma solução de e-mail para empresas, de código aberto. Portanto é um servidor Web recomendado para diversas propostas.
+
 
 

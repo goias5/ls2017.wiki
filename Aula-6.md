@@ -39,7 +39,15 @@ MongoDB
 
  MongoDB é um banco de dados como serviço. O MongoDB Atlas por exemplo, Provê o desenvolvimento, operação, preparação e dimensionamento do Banco de Dados, hospedado na nuvem. Ele pode automatizar operações, possui segurança com autenticação, isolamento de rede, criptografia, e acesso baseado em papéis que mantém os dados protegidos. Cada implementação é geograficamente distribuída, tolerante a erros, e com auto reparos. É facil de fazer o dimensionamento, possui também backups contínuos, e visibilidade da performance, com gráficos, em tempo real, com um painel de controle completo, incluindo alertas customizados.
 
+Spring
+
+ O framework Spring serve principalmente para resolver inserção de dependências. Ajuda a fazer testes unitários entre classes java dependentes entre si, fazendo o gerenciamento necessário e as ligações entre as classes dependentes.
+
 Spring MVC
 
- Spring MVC é um framework para desenvolvimento web. Spring MVC vem junto com as bibliotecas do framework Spring, originalmente desenvolvido como um contêiner leve que visa fornecer serviços para sua aplicação como por exemplo o gerenciamento de objetos ou transação, depois foram adicionadas funcionalidades para facilitar o desenvolvimento web. O Spring possui um XML específico. Possui funcionalidades para atender requisições HTTP, delegar responsabilidades de processamento de dados para outros componentes, preparar a resposta que precisa ser dada, e é uma execelente implementação do padrão MVC (Model, View, Controller). Muito útil na criação de aplicações com este modelo, onde se cria controladores Web para sua aplicação. É recomendado quando se busca seguir este padrão, e recomendado para aplicações Java. É um framework web com vários recursos.
+ Spring MVC é um framework para desenvolvimento web. Spring MVC vem junto com as bibliotecas do framework Spring, que foi originalmente desenvolvido como um contêiner leve que visa fornecer serviços para sua aplicação como por exemplo o gerenciamento de objetos ou transação, depois foram adicionadas funcionalidades para facilitar o desenvolvimento web. O Spring possui um XML específico. Possui funcionalidades para atender requisições HTTP, delegar responsabilidades de processamento de dados para outros componentes, preparar a resposta que precisa ser dada, e é uma execelente implementação do padrão MVC (Model, View, Controller). Muito útil na criação de aplicações com este modelo, onde se cria controladores Web para sua aplicação. É recomendado quando se busca seguir este padrão, e recomendado para aplicações Java. É um framework web com vários recursos. É um módulo do Spring.
+
+Spring Boot
+
+ O Spring Boot serve para criar aplicações Spring independentes. Configura o Spring automaticamente sempre que possível, é possível embutir TomCat, Jetty ou Undertow diretamente, provê recursos prontos para serem utilizados como métricas, configuração externalizada, e checagens de performance da aplicação. Não é preciso gerar código ou configurar XML para usar o Spring Boot. Recomendado para desenvolvimento Java. A biblioteca Spring é utilizada para vários serviços, que foram citados no parágrafo sobre o Spring MVC.
 

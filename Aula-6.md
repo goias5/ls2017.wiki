@@ -49,5 +49,29 @@ Spring MVC
 
 Spring Boot
 
- O Spring Boot serve para criar aplicações Spring independentes. Configura o Spring automaticamente sempre que possível, é possível embutir TomCat, Jetty ou Undertow diretamente, provê recursos prontos para serem utilizados como métricas, configuração externalizada, e checagens de performance da aplicação. Não é preciso gerar código ou configurar XML para usar o Spring Boot. Recomendado para desenvolvimento Java. A biblioteca Spring é utilizada para vários serviços, que foram citados no parágrafo sobre o Spring MVC.
+ O Spring Boot serve para criar aplicações Spring independentes. Configura o Spring automaticamente sempre que possível, de forma que facilita a configuração, inclusive para o desenvolvedor web que utilize Spring MVC. É possível embutir TomCat, Jetty ou Undertow diretamente, provê recursos prontos para serem utilizados como métricas, configuração externalizada, e checagens de performance da aplicação. Não é preciso gerar código ou configurar XML para usar o Spring Boot. Recomendado para desenvolvimento Java. A biblioteca Spring é utilizada para vários serviços, que foram citados no parágrafo sobre o Spring MVC.
+
+Vaadin
+
+ O Vaadin serve para construir a interface de usuário de aplicações web que utilizam java. É uma plataforma de desenvolvimento que oferece todas as ferramentas necessárias para facilmente construir uma aplicação web.
+
+Jenkins
+
+ Jenkins provê vários plugins que facilitam a construção, desenvolvimento e automação. É usado para automatizar a integração de projetos de software, provê integração contínua também, e facilita certos aspectos de uma entrega contínua.
+
+SubVersion
+
+ O SubVersion é um sistema de controle de versão, assim como o git, de código aberto. Ele permite desenvolvimento colaborativo a partir de um repositório único, merge de conteúdo, armazenamento de logs e geração de estatísticas diversas. Atualmente o git tomou boa parte do público, e o SubVersion parece estar sendo deixado de lado.
+
+Java Mission Control
+
+ O Java Mission Control serve para coletar informação detalhada em tempo de execução, facilitando a análise de incidentes no programa. Permite os desenvolvedores java e administradores Java coletar informação detalhada de baixo nível sobre como a Java Virtual Machine (JVM) e a aplicação Java está se comportando. É um conjunto de ferramentas avançado que permite análise eficiente e detalhada dos dados.
+
+Visual VM
+
+ É uma ferramenta visual que se integra com a linha de comando, e, assim como o Java Mission Control, serve para coletar e analisar informações em tempo de execução, gerando gráficos de desempenho, uso de memória, entre outros. Serve para visualizar as threads de processos, a configuração do processo e do ambiente, o processo java local e remoto, ler informação básica sobre um processo java que travou e seu ambiente, entre outras funcionalidades.
+
+New Relic
+
+ Atualmente chamado DataDog, serve assim como as duas ferramentas acima, para monitorar a prover gráficos e estatísticas sobre suas aplicações Java. O DataDog passa por cada serviço e aplicação para ver os números de colisões, taxas de erros, distribuição da latência, visualizar os serviços agregados por tipo, analisar todos os pontos finais dos serviços, entre outras funcionalidades.
 

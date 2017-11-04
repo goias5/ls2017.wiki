@@ -24,12 +24,19 @@ O protocolo SOAP possui um envelope, um cabeçalho e um corpo de mensagem, no se
 
 Na prática, muitas aplicações baseadas em HTTP utilizam cookies e outros mecanismos para manter o estado da sessão. No entanto certas práticas como a reescrita de URLs, não é permitida pelas regras da arquitetura REST, e portanto não caracterizaria uma arquitetura RESTful, problema que contribuiria possivelmente para o REST anêmico, que é a sugestão a ser evitada pela Toughtworks;  
 Esta é a arquitetura utilizada pela internet, e explica sua popularidade e facilidade de uso. Bastante popular para serviços web. Portanto deve-se evitar o REST anêmico, porém a arquitetura RESTful, ou seja, a arquitetura REST utilizada corretamente e devidamente, seguindo suas premissas, deve ser sim utilizada.  
+No Rest anêmico, é comum utilizar um anti-padrão contrário ao design orientado à objetos. Dados e processos são combinados. É basicamente um estilo procedural. Geralmente existem objetos, nomeados com substantivos no espaço de domínio, e estes objetos quase nunca tem algum comportamento, embora estes objetos estão conectados com relações ricas e estruturas que o modelo de domínio realmente tem. São tratados como objetos, porém são objetos anêmicos, sem um comportamento definido. O problema primário que se vê como resultado disso é uma dificuldade de mapear os objetos para um banco de dados. Colocar o comportamento dos objetos em serviços também acaba resultando em scripts de transação, e assim se perde todas as vantagens da utilização deste modelo de domínio.  
+Colocar o comportamento em objetos de domínio não contradiz a abordagem sólida de utilizar camadas para separar o domínio lógico de coisas como persistência e responsabilidades de apresentação da aplicação. A lógica que deveria estar em um objeto de domínio é lógica de domínio, ou seja, validações, cálculos, regras de negócio.  
+Uma causa de confusão é que muitos especialistas em orientação a objetos recomendam uma camada de procedimentos, ou seja, uma camada de serviços, no topo de um modelo de domínio. Mas isso não significa que o modelo de domínio deve então ficar livre de funções, sem comportamento. Pelo contrário, a camada de serviço deve interagir com um modelo de domínio rico e com objetos que possuem funções. A camada de serviço não deve conter nenhuma regra de negócio ou conhecimento de outras partes da aplicação, somente deve coordenar atividades e delegar trabalhos para colaboradores dos objetos de domínio na próxima camada abaixo. Não deve conter estados refletindo a situação do negócio, mas pode conter estados refletindo a situação e progresso das tarefas para o usuário da aplicação.  
+Já a camada de domínio, é responsável por representar conceitos do negócio, informações sobre a situação do negócio, e regras de negócio. Estados que controlam a situação do negócio são controladas aqui, No entanto detalhes técnicos do armazenamento dos dados são delegados para a infraestrutura. Esta camada é o coração do software de negócio.
+O erro mais comum, que gera esta arquitetura de REST anêmico, é esquecer de colocar o procedimento e comportamento no objeto, caindo então numa programação procedural. Se a lógica da aplicação está na camada de serviços, está errado.  
+Portanto devemos evitar ao máximo a arquitetura de REST anêmico, e utilizar a arquitetura RESTful, o REST corretamente empregado.  
 
 https://pt.wikipedia.org/wiki/REST  
 https://www.service-architecture.com/articles/web-services/representational_state_transfer_rest.html  
 https://pt.wikipedia.org/wiki/SOAP  
 https://pt.wikipedia.org/wiki/Chamada_de_procedimento_remoto  
 https://pt.wikipedia.org/wiki/Peer-to-peer  
+https://www.martinfowler.com/bliki/AnemicDomainModel.html  
 
 
 

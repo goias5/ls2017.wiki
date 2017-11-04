@@ -4,9 +4,9 @@ Ao sugerir pipeline como código, que deve ser adotado, está sendo sugerido que
 https://www.gocd.org/2017/05/02/what-does-pipelines-as-code-really-mean.html  
 
 15 - 
-Ao sugerir a adoção de uma equipe de engenheiros de produto de plataforma, será uma equipe que irá cuidar especificamente da plataforma. Com a adoção das novas arquiteturas em nuvem, e em equipes grandes, se torna necessário e proveitoso ter uma equipe para cuidar somente da plataforma, facilitando o trabalho para o restante da equipe, que não irá precisar se importar com a plataforma, que se torna abstraída e preparada pra operação pela equipe de plataforma. Não é necessário separar a equipe de plataforma do restante da equipe no entanto, pode-se ter múltiplas responsabilidades delegadas.  
+Ao sugerir a adoção de uma equipe de engenheiros de produto de plataforma, será uma equipe que irá cuidar especificamente da plataforma. Com a adoção das novas arquiteturas em nuvem, e em equipes grandes, se torna necessário e proveitoso ter uma equipe para cuidar somente da plataforma, facilitando o trabalho para o restante da equipe, que não irá precisar se importar com a plataforma, que se torna abstraída e preparada pra operação pela equipe de plataforma. Não é necessário separar a equipe de plataforma do restante da equipe no entanto, pode-se ter múltiplas responsabilidades delegadas. 
+ 
 https://blog.wikimedia.org/2011/08/17/what-is-platform-engineering/  
-
 https://medium.com/adobe-io/why-do-organizations-need-a-platform-team-910d79893e0a  
 
 19 - 

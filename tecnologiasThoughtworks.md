@@ -38,6 +38,12 @@ https://pt.wikipedia.org/wiki/Chamada_de_procedimento_remoto
 https://pt.wikipedia.org/wiki/Peer-to-peer  
 https://www.martinfowler.com/bliki/AnemicDomainModel.html  
 
-
+23 - 
+Existe um alerta contra a geração de código baseada em especificação (spec-based codegen), que acontece quando os desenvolvedores geram código a partir de especificações de API escritas por exemplo em Swagger ou RAML. É mais recomendado utilizar clientes de API que usam o padrão de leitor tolerante. Uma biblioteca de API de cliente é uma biblioteca também chamada de "helper library", biblioteca de ajuda, pois a mesma provê código pronto para ajudar a aplicação a interagir com diversas APIs. Este código pronto já está na linguagem de programação que você utiliza, no caso tem APIs para várias linguagens, para fazerem a mesma coisa, mas uma em cada linguagem diferente. Pode ser que seja necessário criar a própria API em alguns casos, porém a Toughtworks alerta contra gerar código destas especificações de API Swagger ou RAML, que embora sejam muito úteis para o design de APIs e para extrair documentação das APIs, o código que você irá gerar poderá ser bem difícil de testar e manter.
+https://pt.wikipedia.org/wiki/Web_Services_Description_Language
+https://martinfowler.com/bliki/TolerantReader.html
+https://raml.org/
+https://www.thoughtworks.com/radar/tools/swagger
+https://ffeathers.wordpress.com/2015/10/25/what-is-an-api-client-library/
 
 

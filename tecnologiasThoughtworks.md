@@ -49,7 +49,11 @@ https://ffeathers.wordpress.com/2015/10/25/what-is-an-api-client-library/
 
 29 -
 AWS Lambda está nas recomendações para se experimentar, em conjunto com as arquiteturas sem servidor, combinados com a Amazon API Gateway. É recomendado que ao escrever as funções lambda, para serem executadas no servidor da Amazon, que estas contenham o mínimo de código possível.  
+
 http://docs.aws.amazon.com/lambda/latest/dg/get-started-create-function.html  
 http://docs.aws.amazon.com/lambda/latest/dg/lambda-app.html  
 http://docs.aws.amazon.com/lambda/latest/dg/API_CreateFunction.html  
+
+33 -
+Amazon API Gateway é recomendado para se avaliar, em conjunto novamente com o AWS Lambda e as arquiteturas sem servidor. Provê serviços 
 

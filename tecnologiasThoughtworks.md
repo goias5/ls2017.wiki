@@ -60,3 +60,10 @@ O time da toughtworks recomenda cuidado ao lidar com requisições HTTP/HTTPS ut
 
 https://aws.amazon.com/pt/api-gateway/?sc_channel=PS&sc_campaign=acquisition_BR&sc_publisher=google&sc_medium=english_api_gateway_b&sc_content=api_gateway_e&sc_detail=amazon%20api%20gateway&sc_category=api_gateway&sc_segment=159751719525&sc_matchtype=e&sc_country=BR&s_kwcid=AL!4422!3!159751719525!e!!g!!amazon%20api%20gateway&ef_id=VUA-AgAAAeSbplnm:20171105200454:s  
 
+34 - 
+api.ai agora possui o nome de Dialogflow. É um recurso para construir conversas e gerenciar o fluxo de conversas com o usuário, de forma mais natural, podendo o usuário falar de forma natural, seja por texto ou voz. É utilizado aprendizado de máquina para entender o que os usuários estarão falando, provendo exemplos de entrada que o usuário poderá falar. Esse serviço é disponibilizado atualmente pelo Google gratuitamente. Existem alguns concorrentes como o wit.ai, que também serve para criar conversações mais naturais em aplicações diversas, processando linguagem natural, totalmente gratuito também, porém ele utiliza os dados de sua utilização para sua própria análise e melhoramento do produto. Existe também o Microsoft Bot Framework, porém em fase de pré-estréia atualmente. E também como opção para criação de interfaces conversacionais naturais existe o Amazon Lex, que como é um serviço gerenciado, fazendo o ajuste de escala automaticamente, é pago e o pagamento é feito conforme o uso. porém não há compromissos antecipados nem taxas mínimas.
+
+https://dialogflow.com/  
+https://www.thoughtworks.com/radar/platforms/wit-ai  
+https://aws.amazon.com/pt/lex/  
+

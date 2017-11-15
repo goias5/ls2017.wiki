@@ -72,4 +72,7 @@ https://aws.amazon.com/pt/rekognition/
 https://azure.microsoft.com/pt-br/services/cognitive-services/computer-vision/  
 https://cloud.google.com/vision/  
 
+37 - Datastax Enterprise Graph
+
+https://www.datastax.com/products/datastax-enterprise-graph  
 

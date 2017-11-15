@@ -66,7 +66,7 @@ Existe o Amazon Rekognition por exemplo, um serviço que serve para facilitar a 
 
 Existe também como opção a Microsoft Vision Computer API, que disponibiliza serviços cognitivos, possibilitando criar aplicações inteligentes com algoritmos avançados usando apenas algumas linhas de código. As APIs de serviços cognitivos podem ser usadas gratuitamente, porém para uso de longo prazo ou grandes cotas de uso, é necessário ter uma conta no Microsoft Azurem, e pode ser cobrado certas taxas conforme o uso, assim como no Rekognition. Essas APIs como serviços que estão disponibilizadas pela microsoft incluem, no campo de reconhecimento de imagens, API da pesquisa visual computacional, API de detecção facial, e API de detecção de emoções.  
 
-Existe também como opção o Google Cloud Vision API, que rapidamente classifica as imagens em milhares de categorias, (por exemplo: "veleiro", "leão", "Torre Eiffel"), detecta objetos e rostos individuais e extrai palavras impressas contidas nas imagens. Analisa imagens enviadas na requisição, ou pode ser integrado com imagens armazenados no Google Cloud Storage. Também é um execelente serviço de reconhecimento de imagens.  
+E também, mais uma opção seria o Google Cloud Vision API, que rapidamente classifica as imagens em milhares de categorias, (por exemplo: "veleiro", "leão", "Torre Eiffel"), detecta objetos e rostos individuais e extrai palavras impressas contidas nas imagens. Analisa imagens enviadas na requisição, ou pode ser integrado com imagens armazenados no Google Cloud Storage. Também é um execelente serviço de reconhecimento de imagens.  
 
 https://aws.amazon.com/pt/rekognition/  
 https://azure.microsoft.com/pt-br/services/cognitive-services/computer-vision/  

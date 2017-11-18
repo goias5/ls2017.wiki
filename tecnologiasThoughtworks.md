@@ -83,5 +83,10 @@ http://tinkerpop.apache.org/
 https://en.wikipedia.org/wiki/Apache_Cassandra  
 https://neo4j.com/product/?ref=hro  
 https://pt.wikipedia.org/wiki/ACID  
+https://neo4j.com/developer/cypher/?ref=product  
 
+38 - Electron e recomendado para ser avaliado seu uso, pela Toughtworks. Serve para construir aplicativos multiplataformas utilizando JavaScript, HTML e CSS. É um projeto de código aberto, usa tecnologias como Chromium e Node.js. Os aplicativos multiplataforma são compatível com MAC, Windows e Linux. Serve para construir uma aplicação desktop, com as tecnologias de website (JavaScript, HTML e CSS). Aplicações famosas como o Discord foram construídas utilizando o Electron.  
 
+https://electronjs.org/  
+
+39 - 

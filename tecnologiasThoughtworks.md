@@ -72,7 +72,16 @@ https://aws.amazon.com/pt/rekognition/
 https://azure.microsoft.com/pt-br/services/cognitive-services/computer-vision/  
 https://cloud.google.com/vision/  
 
-37 - Datastax Enterprise Graph
+37 - Datastax Enterprise Graph é um servidor para seus dados em nuvem, foi construído baseado no Cassandra, um banco de dados não SQL, gratuito e de código aberto, que foi designado para lidar com grandes quantidades de volume de dados, espalhados por diversos servidores e centros de dados, de forma tolerante a falhas, com grande disponibilidade e escalabilidade. Com isso em mente, o Datastax é um banco de dados de grafos, poderoso o suficiente para lidar com conjuntos de dados massivos, além de prover ferramentas avançadas capazes de fazerem requisições para análises bem profundas. Pode lidar com bilhões de itens e suas relações divididas em centenas de máquinas que estão em múltiplos centros de dados, sem nenhuma falha.  
+O Datastax Enterprise Graph é composto de vértices (objetos) e arestas (as relações entre objetos). Os vértices são designados para ter múltiplas arestas, tornando fácil o processo e tirando a necessidade de tabelas complexas. Possui um modelo de dados flexível, possibilitando adicionar relações de chave posteriormente. A linguagem de requisição utilizada é a de código aberto Gremlin. Geralmente requer 110x menos código que um banco de dados relacional tradicional necessitaria.  
+O Apache TinkerPop/Gremlin é baseado em grafos, como dito anteriormente, e estes grafos são compostos de vértices, que são objetos, como uma pessoa por exemplo, podendo possuir atributos como nome, idade, etc, e as arestas, que são relações entre objetos, por exemplo a relação entre pessoa e computador, possuindo esta pessoa um determinado computador. Cada vértice pode ser conectado com outro, de acordo com uma aresta que em sua propriedade explica a relação.  
+O Neo4J era a tecnologia anterior recomendada para adotar. Porém, segundo a Toughtworks, o Neo4J começou a mostrar certas limitações, porém ao utilizar o Datastax Enterprise Graph você perde as transações ACID (atômicas, consistentes, isoladas e duráveis) e a natureza do esquema livre em tempo de execução do Neo4J, porém ganhando acesso às tabelas Cassandra subjacentes, a integração com o Spark para cargas de trabalho analíticas, e claro a poderosa linguagem de requisição TinkerPop/Gremlin. Portanto atualmente a Toughtworks recomenda que seja avaliado o uso do Datastax Enterprise Graph.  
 
 https://www.datastax.com/products/datastax-enterprise-graph  
+https://www.thoughtworks.com/radar/platforms/neo4j  
+http://tinkerpop.apache.org/  
+https://en.wikipedia.org/wiki/Apache_Cassandra  
+https://neo4j.com/product/?ref=hro  
+https://pt.wikipedia.org/wiki/ACID  
+
 

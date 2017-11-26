@@ -102,3 +102,7 @@ https://itnext.io/whats-up-with-r3cev-f2dfccffe5b9
 https://news.bitcoin.com/r3cev-corda-is-not-building-a-blockchain/  
 https://pt.wikipedia.org/wiki/Blockchain  
 https://pt.wikipedia.org/wiki/Banco_de_dados_distribu%C3%ADdos  
+https://www.youtube.com/watch?v=90rmBzT8-J0  
+http://computerworld.com.br/tudo-o-que-voce-queria-saber-sobre-blockchain-e-tinha-receio-de-perguntar  
+http://www.proof.com.br/blog/blockchain/  
+https://guiadobitcoin.com.br/entenda-o-que-sao-pools-de-mineracao-e-quais-sao-as-melhores/  

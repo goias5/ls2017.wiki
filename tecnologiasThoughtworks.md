@@ -107,3 +107,4 @@ http://computerworld.com.br/tudo-o-que-voce-queria-saber-sobre-blockchain-e-tinh
 http://www.proof.com.br/blog/blockchain/  
 https://guiadobitcoin.com.br/entenda-o-que-sao-pools-de-mineracao-e-quais-sao-as-melhores/  
 https://www.youtube.com/watch?v=PQQ0NpwqMlg&t=6s  
+The Age of Cryptocurrency: How Bitcoin and Digital Money Are Challenging the Global Economic Order, by Paul Vigna  (Author),‎ Michael J. Casey  (Author)  

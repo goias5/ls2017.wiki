@@ -109,3 +109,4 @@ https://guiadobitcoin.com.br/entenda-o-que-sao-pools-de-mineracao-e-quais-sao-as
 https://www.youtube.com/watch?v=PQQ0NpwqMlg&t=6s  
 The Age of Cryptocurrency: How Bitcoin and Digital Money Are Challenging the Global Economic Order, by Paul Vigna  (Author),‎ Michael J. Casey  (Author)  
 https://bitcoin.org/pt_BR/faq
+http://rafael.adm.br/p/como-comprar-ether-a-moeda-do-ethereum-no-brasil
